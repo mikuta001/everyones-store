@@ -1,0 +1,8 @@
+{
+  "name": "everyones-store",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ]
+}
